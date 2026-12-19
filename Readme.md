@@ -13,7 +13,7 @@
 ## Usage
 
 ~~~sh
-go get github.com/netsinweb/go-lib-configloader@v1.0.0
+go get github.com/netsinweb/go-lib-configloader@v1.0.1
 ~~~
 
 ## Example
